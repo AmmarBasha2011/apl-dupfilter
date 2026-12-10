@@ -1,20 +1,20 @@
 {
-  "name": "dupfilter",
-  "package": "dupfilter",
-  "version": "1.0.0",
-  "title": "مكتبة dupfilter للغة APL",
-  "description": "مكتبة dupfilter للغة APL. كلمات عربية للغة APL تلف حزمة dupfilter.",
-  "entry": "dupfilter_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dupfilter"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dupfilter"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dupfilter"
+ "name": "dupfilter",
+ "package": "dupfilter",
+ "version": "1.0.0",
+ "title": "مكتبة dupfilter للغة APL",
+ "description": "تصفية العناصر المكرّرة بأسماء عربية: الإدراج الفردي والجماعي بشكل غير متزامن.",
+ "entry": "dupfilter_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dupfilter"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dupfilter"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dupfilter"
 }
